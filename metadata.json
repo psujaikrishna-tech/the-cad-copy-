@@ -1,0 +1,6 @@
+{
+  "name": "The Cadd Copy",
+  "description": "Architectural CAD plotting, civil construction drawing printing, and interior design studio in Subbarayan Nagar, Teynampet, Chennai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
